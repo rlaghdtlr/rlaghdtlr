@@ -37,9 +37,9 @@
 
 <img src="docs/images/display.jpg" alt="전광판 표출 시스템 관리 패널" width="720">
 
-#### 예약 웹 사이트 — [app.papky.net](https://app.papky.net) · [papky.ddnsfree.com](https://papky.ddnsfree.com)
+#### 예약 웹 사이트 — [reserv.papky.net](https://reserv.papky.net)
 
-스터디룸 예약 시스템을 구현한 웹사이트입니다. 사용자 예약, 관리자 대시보드, 댓글이 달리는 게시판, 마이페이지를 갖추고 있으며 세션 기반으로 로그인합니다. 두 주소는 같은 서비스로 연결됩니다.
+스터디룸 예약 시스템을 구현한 웹사이트입니다. 사용자 예약, 관리자 대시보드, 댓글이 달리는 게시판, 마이페이지를 갖추고 있으며 세션 기반으로 로그인합니다.
 
 `Vue 3` `Vite` `TypeScript` `Pinia` `Bootstrap`
 
@@ -105,9 +105,21 @@
 
 #### EMWaveManager
 
-전자파 신호등 표출 화면입니다.
+전자파 신호등 관리 화면입니다.
 
-<img src="docs/images/emwave.jpg" alt="EMWaveManager 전자파 신호등 표출 화면" width="720">
+<img src="docs/images/emwave.jpg" alt="EMWaveManager 전자파 신호등 관리 화면" width="720">
+
+#### WebManager
+
+두 회사 홈페이지의 콘텐츠, 방문 통계, 서버 상태를 관리하는 웹 관리자입니다.
+
+사이트 선택 화면입니다.
+
+<img src="docs/images/webmanager-select.jpg" alt="WebManager 사이트 선택 화면" width="720">
+
+방문자 모니터링 화면입니다.
+
+<img src="docs/images/webmanager-monitor.jpg" alt="WebManager 방문자 모니터링 화면" width="720">
 
 ### 공개 레포지토리
 
