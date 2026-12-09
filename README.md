@@ -103,6 +103,12 @@
 | --- | --- |
 | <img src="docs/images/stcn-show.jpg" alt="STCN Show 제어 화면"> | <img src="docs/images/stcn-show-manager.jpg" alt="STCN Show Manager 페이지 메이커"> |
 
+#### EMWaveManager
+
+전자파 신호등 표출 화면입니다.
+
+<img src="docs/images/emwave.jpg" alt="EMWaveManager 전자파 신호등 표출 화면" width="720">
+
 ### 공개 레포지토리
 
 #### [stcN](https://github.com/rlaghdtlr/stcN)
