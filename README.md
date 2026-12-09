@@ -27,7 +27,7 @@
 
 `Nuxt 4` `Nuxt UI` `Ollama` `PM2`
 
-<img src="docs/images/webllm.jpg" alt="PAPKY WebLLM 입장 화면" width="420">
+<img src="docs/images/webllm.jpg" alt="PAPKY WebLLM 채팅 화면" width="720">
 
 #### [전광판 표출 시스템](https://display.papky.net)
 
@@ -116,12 +116,6 @@ GitHub Pages로 공개한 레포지토리 사이트입니다. 외부 조도 기�
 엑셀 시트의 데이터를 워드 기본 파일에 채워 워드 문서를 만들어 주는 메일머지 웹앱입니다. 태그 클릭 복사, 진행 표시, 실시간 파일명 미리보기를 지원하며 [GitHub Pages](https://rlaghdtlr.github.io/auto-doc/)에서 바로 쓸 수 있습니다.
 
 <img src="docs/images/auto-doc.jpg" alt="auto-doc 메일머지 화면" width="720">
-
-#### [magnetic_field_monitor](https://github.com/rlaghdtlr/magnetic_field_monitor)
-
-RS-232C로 자계 노출 측정기와 통신하는 Python 데스크톱 모니터링 프로그램입니다. CRC-16 검증을 포함한 프레임 송수신, 장치·자계 상태 조회, 자계 강도·주파수 제어, 로그 CSV 내보내기를 PyQt5 화면에서 다룹니다.
-
-`Python` `PyQt5` `pyserial`
 
 ## Contact
 
