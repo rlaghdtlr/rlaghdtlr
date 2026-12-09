@@ -105,9 +105,21 @@
 
 #### EMWaveManager
 
-전자파 신호등 표출 화면입니다.
+전자파 신호등 관리 화면입니다.
 
-<img src="docs/images/emwave.jpg" alt="EMWaveManager 전자파 신호등 표출 화면" width="720">
+<img src="docs/images/emwave.jpg" alt="EMWaveManager 전자파 신호등 관리 화면" width="720">
+
+#### WebManager
+
+두 회사 홈페이지의 콘텐츠, 방문 통계, 서버 상태를 관리하는 웹 관리자입니다.
+
+사이트 선택 화면입니다.
+
+<img src="docs/images/webmanager-select.jpg" alt="WebManager 사이트 선택 화면" width="720">
+
+방문자 모니터링 화면입니다.
+
+<img src="docs/images/webmanager-monitor.jpg" alt="WebManager 방문자 모니터링 화면" width="720">
 
 ### 공개 레포지토리
 
