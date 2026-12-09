@@ -6,7 +6,7 @@
 
 (주)에스티씨네트웍스
 
-[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=papky)](https://solved.ac/ko/u/papky)
+[solved.ac](https://solved.ac/ko/u/papky)
 
 ## Skills
 
