@@ -21,6 +21,22 @@
 
 ### 개인 서버에 배포한 웹 서비스
 
+#### [papky.net](https://papky.net) — 쇼케이스 포털
+
+직접 만든 서브도메인 사이트를 한곳에서 모아 보여 주는 입구입니다. 카드를 누르면 해당 사이트가 새 탭에서 열리고, GitHub로 로그인한 관리자는 쇼케이스 카드를 관리할 수 있습니다.
+
+`Nuxt` `Nuxt UI`
+
+<img src="docs/images/portal-home.jpg" alt="papky.net 쇼케이스 포털 메인 화면" width="720">
+
+#### 서버 대시보드
+
+개인 서버의 CPU·메모리·디스크·부하와 상위 프로세스를 한 화면에서 확인하는 모니터링 대시보드입니다. 실시간 갱신과 코어별 사용률, 시간 흐름 차트를 제공합니다. 외부 공개 URL은 두지 않았습니다.
+
+`Nuxt` `Node.js`
+
+<img src="docs/images/server-dashboard.jpg" alt="서버 대시보드 개요 화면 (민감정보 모자이크)" width="720">
+
 #### [PAPKY WebLLM](https://llm.papky.net)
 
 로컬 Ollama 모델로 동작하는 AI 채팅 서비스입니다. Nuxt 4와 Nuxt UI Chat으로 스트리밍 채팅을 구현했고, 자동입력방지문자를 거친 게스트 입장과 GitHub·Google 로그인을 지원합니다. 계정으로 로그인하면 대화가 서버와 동기화되고, 이미지 첨부 시 비전 모델로 요청을 넘깁니다. 관리자 화면에서 사용량과 서버 상태를 확인하고 전역 모델을 전환할 수 있습니다.
