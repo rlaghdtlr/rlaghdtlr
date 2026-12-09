@@ -1,72 +1,29 @@
-# 👋 About Me
+# 김홍식 (PAPKY)
 
-안녕하세요! 저는 풀스택 개발자 김홍식입니다. 주로 Vue.js와 Node.js를 사용하여 웹 애플리케이션을 개발하며, 클린 코드와 효율적인 UI/UX 디자인에 관심이 많습니다.
+안녕하세요. 풀스택 개발자 김홍식입니다.
+
+주로 Vue.js와 Node.js로 웹 애플리케이션을 개발합니다. 클린 코드와 UI/UX를 중요하게 생각합니다.
+
+(주)에스티씨네트웍스
 
 [![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=papky)](https://solved.ac/ko/u/papky)
 
-# 💪Skills
+## Skills
 
-## 💻 Tech Stack
+| | |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Python, Dart, HTML5, CSS3, SCSS |
+| Web | Vue.js, Nuxt, Nuxt UI, Node.js, Express.js, Bootstrap, Flutter |
+| Data | MySQL, SQLite |
+| Tools | Git, Docker, Electron, PyTorch, Cursor, Google Colab |
 
-### Platforms & Languages
+## Projects
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?&style=for-the-badge&logo=JavaScript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?&style=for-the-badge&logo=HTML5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?&style=for-the-badge&logo=CSS&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=for-the-badge&logo=Python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2.svg?&style=for-the-badge&logo=Dart&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?&style=for-the-badge&logo=MySQL&logoColor=white)
+- [stcN](https://github.com/rlaghdtlr/stcN) — 레포지토리 사이트. [색도좌표](https://rlaghdtlr.github.io/stcN/chromaticity/), [전광판 표출](https://rlaghdtlr.github.io/stcN/electronic-display-new/)
+- [auto-doc](https://github.com/rlaghdtlr/auto-doc) — 엑셀 시트와 워드 파일을 바탕으로 워드 문서를 만드는 메일머지 웹앱
+- [magnetic_field_monitor](https://github.com/rlaghdtlr/magnetic_field_monitor) — RS-232C로 자계 노출 측정기와 통신하는 Python 모니터링 시스템
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?&style=for-the-badge&logo=TypeScript&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699.svg?&style=for-the-badge&logo=Sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3.svg?&style=for-the-badge&logo=Bootstrap&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D.svg?&style=for-the-badge&logo=Vue.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B.svg?&style=for-the-badge&logo=Flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933.svg?&style=for-the-badge&logo=Node.js&logoColor=white)
+## Contact
 
-![Express.js](https://img.shields.io/badge/Express.js-000000.svg?&style=for-the-badge&logo=Express&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00C58E.svg?&style=for-the-badge&logo=Nuxt&logoColor=white)
-![NuxtUI](https://img.shields.io/badge/NuxtUI-00C58E.svg?&style=for-the-badge&logo=Nuxt&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED.svg?&style=for-the-badge&logo=Docker&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F.svg?&style=for-the-badge&logo=Electron&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C.svg?&style=for-the-badge&logo=PyTorch&logoColor=white)
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032.svg?&style=for-the-badge&logo=Git&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-008080.svg?&style=for-the-badge&logo=Cursor&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00.svg?&style=for-the-badge&logo=Google%20Colab&logoColor=white)
-
-<!--
-## 🚀 Projects
-- **[프로젝트 이름](프로젝트 링크)**: 프로젝트에 대한 간단한 설명. 이 프로젝트에서 사용된 주요 기술 (Vue.js, Node.js, MySQL 등) 및 기여 내용.
-- **[프로젝트 이름](프로젝트 링크)**: 프로젝트에 대한 간단한 설명. 이 프로젝트에서 사용된 주요 기술 및 기여 내용.
--->
-
-# :mailbox_with_mail: Contacts
-
-<!--[![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://mypage.tistory.com/)](https://mypage.tistory.com/) -->
-
-[![Naver Badge](https://img.shields.io/badge/Naver-03C75A?style=flat-square&logo=Naver&logoColor=white&link=mailto:rlaghdtlrjkl@naver.com)](mailto:rlaghdtlrjkl@naver.com)
-[![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:rlaghdtlrjkl@gmail.com)](mailto:rlaghdtlrjkl@gmail.com)
-
-rlaghdtlrjkl@naver.com
-
-rlaghdtlrjkl@gmail.com
-
-<!--
-**rlaghdtlr/rlaghdtlr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Naver · [rlaghdtlrjkl@naver.com](mailto:rlaghdtlrjkl@naver.com)
+- Gmail · [rlaghdtlrjkl@gmail.com](mailto:rlaghdtlrjkl@gmail.com)
